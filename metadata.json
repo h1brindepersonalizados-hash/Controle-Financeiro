@@ -1,5 +1,5 @@
 {
-  "name": "Copy of Meu controle financeiro",
+  "name": "Meu controle financeiro",
   "description": "Um aplicativo para controle financeiro pessoal. Adicione entradas e saídas por texto ou voz, visualize o balanço e exporte os dados.",
   "requestFramePermissions": [
     "microphone"
